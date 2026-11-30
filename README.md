@@ -253,6 +253,7 @@ We collect recent advances in **Agentic MLLMs** and categorize them into three c
 | 2508 | Simple o3: Towards Interleaved Vision-Language Reasoning | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge)](https://arxiv.org/abs/2508.12109) | - |
 | 2508 | Thyme: Think Beyond Images | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge)](https://arxiv.org/abs/2508.11630) | [![Code](https://img.shields.io/badge/Code-A42C25?style=for-the-badge&color=black)](https://thyme-vl.github.io/) |
 | 2509 | Mini-o3: Scaling Up Reasoning Patterns and Interaction Turns for Visual Search | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge)](https://arxiv.org/abs/2509.07969) | [![Code](https://img.shields.io/badge/Code-A42C25?style=for-the-badge&color=black)](https://mini-o3.github.io/) |
+| 2605 | LensVLM: Selective Context Expansion for Compressed Visual Representation of Text | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge)](https://arxiv.org/abs/2605.07019) | [![Code](https://img.shields.io/badge/Code-A42C25?style=for-the-badge&color=black)](https://github.com/apple-aiml-research/ml-lensvlm) |
 
 
 <!--
